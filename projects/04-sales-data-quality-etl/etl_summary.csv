@@ -1,0 +1,6 @@
+﻿metric,value
+rows_before,10120.0
+rows_after,10000.0
+duplicate_removed,120.0
+quality_score_before,0.9437
+quality_score_after,1.0

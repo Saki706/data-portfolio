@@ -18,7 +18,7 @@
 1. `04-sales-data-quality-etl`：先理解数据为什么需要清洗。
 2. `01-user-growth-funnel-retention`：掌握多表关联、漏斗和留存口径。
 3. `03-sportswear-business-profit-analysis`：理解电商经营指标和商品策略。
-4. `02-ai-content-evaluation-prompt-optimization`：把部分模拟样本替换成自己的真实AI输出。
+4. `02-ai-content-evaluation-prompt-optimization`：把部分模拟样本替换成自己的真实输出。
 
 ## Local setup
 
